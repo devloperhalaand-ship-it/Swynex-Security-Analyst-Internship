@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"3 assets / 24 events / counts 8, 10, 6","3 assets / 24 events / counts 8, 10, 6",PASS,Evidence.txt - T01
+T02,Missing or empty input,Rejected empty input,Rejected empty input,PASS,Evidence.txt - T02
+T03,Constraint violation,Rejected LAB-99 at EVENT-0001,Rejected LAB-99 at EVENT-0001,PASS,Evidence.txt - T03
